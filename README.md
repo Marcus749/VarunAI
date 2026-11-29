@@ -12,7 +12,7 @@ Setting up Varun AI is incredibly easy! You can run this project on a Windows, M
 
 ### Prerequisites
 - **Node.js** (Version 22.13 or newer). Download it for free from [nodejs.org](https://nodejs.org/).
-- **Git** (Optional, for downloading the code).
+- Git (Optional, for downloading the code).
 
 ### Step 1: Get the Code
 Download this repository to your computer. Open your terminal or command prompt and run:
